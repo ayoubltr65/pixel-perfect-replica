@@ -266,13 +266,13 @@
   .desktop-nav,.currency-label { display: none; }
   .mobile-menu { display: inline-flex; }
   .header-actions { gap: 12px; }
-  .hero-stage { height: 730px; min-height: 0; }
+  .hero-stage { height: 680px; min-height: 0; }
   .hero-copy { width: 100%; padding: 52px 7% 0; text-align: center; }
   .hero-copy h1 { font-size: 43px; }
   .hero-copy .eyebrow { margin-bottom: 18px; }
   .hero-copy p { margin: 20px auto; font-size: 13px; }
-  .hero-cta { justify-content: center; }
-  .hero-photo { top: auto; bottom: 12px; right: 0; width: 100%; height: 340px; }
+  .hero-cta { justify-content: center; gap: 8px; flex-wrap: wrap; }
+  .hero-photo { top: auto; bottom: 12px; right: 0; width: 100%; height: 300px; }
   .hero-index { display: none; }
   .hero-note { right: 0; bottom: 8px; width: 100%; text-align: center; font-size: 8px; }
   .trust-band { padding: 24px 6%; gap: 17px; grid-template-columns: 1fr; }
