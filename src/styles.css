@@ -215,6 +215,22 @@
 .product-name { margin-top: 12px; display: flex; justify-content: space-between; align-items: center; }
 .product-name h3 { font-size: 22px; font-weight: 500; }
 .product-card p { margin-top: 10px; font-size: 13px; color: var(--muted-foreground); }
+.charger-note { display: flex; align-items: center; gap: 6px; margin-top: 16px; font-size: 11px; color: var(--foreground); }
+.colour-list { display: flex; flex-wrap: wrap; gap: 9px 12px; margin-top: 15px; }
+.colour-list>span { display: inline-flex; align-items: center; gap: 5px; font-size: 9px; color: var(--muted-foreground); }
+.colour-swatch { display: inline-block; width: 11px; height: 11px; border: 1px solid var(--border); border-radius: 50%; background: var(--swatch-silver); }
+:root { --swatch-black: oklch(.25 0 0); --swatch-silver: oklch(.9 .008 240); --swatch-white: oklch(.98 0 0); --swatch-pink: oklch(.77 .14 345); --swatch-teal: oklch(.65 .08 180); --swatch-ultramarine: oklch(.58 .16 275); --swatch-natural: oklch(.73 .02 85); --swatch-desert: oklch(.75 .05 65); --swatch-blue: oklch(.33 .04 260); --swatch-orange: oklch(.69 .15 43); --swatch-glacier: oklch(.89 .025 225); --swatch-burgundy: oklch(.4 .09 15); }
+.colour-swatch[data-colour="Black"],.colour-swatch[data-colour="Black Titanium"] { background: var(--swatch-black); }
+.colour-swatch[data-colour="White"],.colour-swatch[data-colour="White Titanium"] { background: var(--swatch-white); }
+.colour-swatch[data-colour="Pink"] { background: var(--swatch-pink); }
+.colour-swatch[data-colour="Teal"] { background: var(--swatch-teal); }
+.colour-swatch[data-colour="Ultramarine"] { background: var(--swatch-ultramarine); }
+.colour-swatch[data-colour="Natural Titanium"] { background: var(--swatch-natural); }
+.colour-swatch[data-colour="Desert Titanium"] { background: var(--swatch-desert); }
+.colour-swatch[data-colour="Deep Blue"] { background: var(--swatch-blue); }
+.colour-swatch[data-colour="Cosmic Orange"] { background: var(--swatch-orange); }
+.colour-swatch[data-colour="Glacier"] { background: var(--swatch-glacier); }
+.colour-swatch[data-colour="Burgundy"] { background: var(--swatch-burgundy); }
 .editorial { background: var(--stage); color: var(--stage-foreground); padding: 64px 8% 0; text-align: center; overflow: hidden; }
 .editorial .eyebrow { color: var(--muted-foreground); }
 .editorial h2 { font-size: 42px; font-weight: 500; margin: 15px 0; }
