@@ -1,0 +1,4 @@
+import { createFileRoute } from '@tanstack/react-router';
+import { pageHead } from '@/lib/page-head';
+export const Route = createFileRoute('/returns')({ head: () => pageHead('Returns & refunds', 'A clear policy. A considered purchase.'), component: Page });
+function Page() { return <section className="page-content"><span className="eyebrow">RETURNS & REFUNDS</span><h1>A clear policy. A considered purchase.</h1><p className="policy-notice">Draft information — awaiting store owner confirmation before orders open.</p><h2>Return requests</h2><p>The return address, contact method and return procedure are awaiting confirmation.</p><h2>Refunds</h2><p>Refund timings, inspection requirements and shipping responsibility must be confirmed before this policy is finalised.</p><h2>Your rights</h2><p>This draft does not limit any statutory consumer rights. The final policy will reflect applicable law.</p></section>; }
