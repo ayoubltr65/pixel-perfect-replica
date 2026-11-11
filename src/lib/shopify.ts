@@ -27,6 +27,7 @@ export async function mutateCart(operation: 'cartCreate' | 'cartLinesAdd' | 'car
   const args = operation === 'cartCreate' ? 'input: $input' : operation === 'cartLinesRemove' ? 'cartId: $cartId, lineIds: $lineIds' : 'cartId: $cartId, lines: $lines';
   const data = await storefrontApiRequest<Record<string, { cart: Cart | null; userErrors: { message: string }[] }>>(`mutation(${declarations}) { ${operation}(${args}) { cart { ${CART_FIELDS} } userErrors { message } } }`, variables);
   const result = data[operation];
+  if (!result) throw new Error('Unable to update your cart. Please try again.');
   if (result.userErrors.length) throw new Error(result.userErrors.map(e => e.message).join(', '));
   if (!result.cart) throw new Error('Cart not found');
   return result.cart;

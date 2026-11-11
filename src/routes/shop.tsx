@@ -6,7 +6,7 @@ import { ProductGrid } from '@/components/product-grid';
 import { CatalogError, CatalogNotFound } from '@/components/store-shell';
 import { Button } from '@/components/ui/button';
 export const Route = createFileRoute('/shop')({
-  validateSearch: (search: Record<string, unknown>): { series?: string } => ({ series: typeof search.series === 'string' ? search.series : undefined }),
+  validateSearch: (search: Record<string, unknown>): { series?: string | undefined } => ({ series: typeof search['series'] === 'string' ? search['series'] : undefined }),
   loader: ({ context }) => context.queryClient.ensureQueryData(productsOptions),
   head: () => pageHead('Shop iPhone', 'Browse original Apple iPhones with verified prices and availability.'),
   component: Shop, errorComponent: CatalogError, notFoundComponent: CatalogNotFound,
