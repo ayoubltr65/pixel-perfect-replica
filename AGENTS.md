@@ -30,6 +30,7 @@ use the editor.
 <!-- LOVABLE:END -->
 
 ## Store architecture
+- Keep shared delivery policy in a browser-safe module and hand tracking numbers to official DHL Track & Trace; no local shipment-status simulation or storage.
 - Use Shopify Storefront API 2026-10 as the catalog and cart source of truth; never derive inventory, prices or payment status locally.
 - Keep model eligibility and purchase eligibility in pure catalog rules with tests so every product surface enforces the same restrictions.
 - Persist only the Shopify cart response through Zustand with hydration deferred until mount to avoid SSR mismatches.

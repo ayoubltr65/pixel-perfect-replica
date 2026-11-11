@@ -253,6 +253,15 @@
 .page-content summary { cursor: pointer; font-size: 16px; }
 .page-content details p { margin-top: 15px; }
 .policy-notice { border-left: 2px solid var(--border); padding: 12px 20px; margin: 24px 0; }
+.delivery-note { display: flex; gap: 12px; align-items: flex-start; padding: 20px 0; border-block: 1px solid var(--border); margin: 24px 0; font-size: 13px; }
+.delivery-note>svg { flex-shrink: 0; margin-top: 2px; }
+.delivery-note strong { font-weight: 550; }
+.delivery-note p, .detail-copy .delivery-note p { font-size: 12px; margin: 8px 0; line-height: 1.8; }
+.tracking-form { display: grid; gap: 12px; max-width: 650px; margin: 36px 0; padding-block: 28px; border-block: 1px solid var(--border); }
+.tracking-controls { display: flex; gap: 12px; }
+.tracking-controls input { min-width: 0; flex: 1; height: 40px; }
+.tracking-controls button { flex-shrink: 0; }
+.page-content .tracking-help { font-size: 12px; margin: 0; }
 .product-detail { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; padding: 60px 8% 90px; }
 .detail-image { background: var(--secondary); display: grid; place-items: center; min-height: 500px; border-radius: var(--radius); }
 .detail-image img { width: 90%; height: 440px; object-fit: contain; }
@@ -277,6 +286,7 @@
 .bag-summary>div { display: flex; justify-content: space-between; margin-bottom: 15px; font-size: 14px; }
 .bag-summary p { color: var(--muted-foreground); font-size: 11px; margin: 18px 0; }
 @media (max-width: 767px) {
+  .tracking-controls { flex-direction: column; }
   .store-header { height: 70px; padding: 0 6%; }
   .wordmark { font-size: 25px; }
   .desktop-nav,.currency-label { display: none; }

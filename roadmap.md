@@ -1,4 +1,5 @@
 # Webshop roadmap
+- [ ] Add confirmed delivery times and a DHL shipment-number tracking page; verify tracking handoff and mobile layout.
 - [x] Premium storefront, shop, detail pages and customer information pages.
 - [x] Real Shopify catalog and persistent cart integration; strict seven-model allowlist.
 - [x] Verify desktop/mobile navigation, filters and empty bag; five rule/routing tests pass. Purchases cannot be verified without configured products.
