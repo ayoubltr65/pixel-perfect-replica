@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Store architecture
+- Use Shopify Storefront API 2026-10 as the catalog and cart source of truth; never derive inventory, prices or payment status locally.
+- Keep model eligibility and purchase eligibility in pure catalog rules with tests so every product surface enforces the same restrictions.
+- Persist only the Shopify cart response through Zustand with hydration deferred until mount to avoid SSR mismatches.
+- Use leaf routes for each customer information page and shared root navigation/footer to keep URLs and metadata distinct.
+- Do not add custom payment success pages or Mollie payment code until a verified payment integration and authoritative order storage are configured.

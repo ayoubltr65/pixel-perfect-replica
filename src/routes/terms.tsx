@@ -1,0 +1,4 @@
+import { createFileRoute } from '@tanstack/react-router';
+import { pageHead } from '@/lib/page-head';
+export const Route = createFileRoute('/terms')({ head: () => pageHead('Terms & conditions', 'The details that matter.'), component: Page });
+function Page() { return <section className="page-content"><span className="eyebrow">TERMS & CONDITIONS</span><h1>The details that matter.</h1><p className="policy-notice">Draft information — awaiting store owner confirmation before orders open.</p><h2>Seller information</h2><p>Company identity, registration details, address and VAT information must be completed before trading.</p><h2>Orders and payments</h2><p>Prices and availability must be confirmed before purchase. An order must not be treated as paid without verified payment confirmation.</p><h2>Applicable terms</h2><p>Delivery, cancellation, returns, liability and governing-law provisions are awaiting the store owner’s review.</p></section>; }

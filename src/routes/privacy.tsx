@@ -1,0 +1,4 @@
+import { createFileRoute } from '@tanstack/react-router';
+import { pageHead } from '@/lib/page-head';
+export const Route = createFileRoute('/privacy')({ head: () => pageHead('Privacy policy', 'Your privacy matters.'), component: Page });
+function Page() { return <section className="page-content"><span className="eyebrow">PRIVACY POLICY</span><h1>Your privacy matters.</h1><p className="policy-notice">Draft information — awaiting store owner confirmation before orders open.</p><h2>Data controller</h2><p>The legal company name, address and privacy contact are awaiting confirmation.</p><h2>Personal information</h2><p>An order may require contact, delivery and payment information. The final policy will explain the purposes, lawful bases, processors and retention periods.</p><h2>Your privacy rights</h2><p>The procedure for access, correction, deletion and other applicable rights will be published with the privacy contact.</p></section>; }

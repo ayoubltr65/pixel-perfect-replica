@@ -1,0 +1,4 @@
+import { createFileRoute } from '@tanstack/react-router';
+import { pageHead } from '@/lib/page-head';
+export const Route = createFileRoute('/shipping')({ head: () => pageHead('Shipping information', 'Every detail, before delivery.'), component: Page });
+function Page() { return <section className="page-content"><span className="eyebrow">SHIPPING INFORMATION</span><h1>Every detail, before delivery.</h1><p className="policy-notice">Draft information — awaiting store owner confirmation before orders open.</p><h2>Delivery destinations</h2><p>Shipping destinations, carriers and delivery times are awaiting confirmation from the store owner.</p><h2>Shipping costs</h2><p>Confirmed delivery charges will be shown before payment. No shipping rates have been configured yet.</p><h2>Order tracking</h2><p>Tracking and dispatch procedures will be published when confirmed.</p></section>; }

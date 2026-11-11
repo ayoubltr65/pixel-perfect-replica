@@ -9,6 +9,10 @@ const buttonVariants = cva(
   {
     variants: {
       variant: {
+        hero: "bg-stage-foreground text-stage rounded-full hover:bg-stage-foreground/90",
+        stageLink: "text-stage-foreground hover:bg-stage-foreground/10",
+        filter: "rounded-full border border-border bg-background text-muted-foreground hover:bg-secondary",
+        filterActive: "rounded-full bg-foreground text-background",
         default: "bg-primary text-primary-foreground shadow hover:bg-primary/90",
         destructive: "bg-destructive text-destructive-foreground shadow-sm hover:bg-destructive/90",
         outline:
